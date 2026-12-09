@@ -1,0 +1,8 @@
+#VENV 
+.venv 
+
+# I'm not pushing my learning diary
+*G.md
+
+#The csv files are too big so I'll not push them 
+/data/*.csv 
